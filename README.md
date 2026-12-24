@@ -10,6 +10,23 @@ This repository holds no code. It is a directory of small YAML items with perman
 UIDs, validated by `tl check`. Consumers import it under a namespace and reference
 its rules as `mdn:SR-0001`.
 
+## Before you rely on this
+
+**This source is deliberately not ratified.** It is a transcription of a published
+standard, not expert advice. Nobody here has judged whether a clause is right for your work.
+
+You can borrow it as it stands while you explore. Before you rely on it in production,
+make your own copy, have someone qualified check and ratify the items you use, and point
+your project at a tag of that copy. `tl check --deep-strict` (throughline 6.4.0 or later)
+names the items that still need ratifying.
+[Adopting a published source](https://github.com/rhodium-org/throughline/blob/main/ADOPTING_SOURCES.md)
+gives the steps.
+
+- **Checking a rule:** find its topic (`attrs.source_ref`) in [MDN Web
+  Docs](https://developer.mozilla.org/).
+- **Sharing your copy:** the rule text comes from MDN, under CC BY-SA 2.5. If you share a
+  changed version, it must be under the same licence. See [NOTICE](NOTICE).
+
 ## One of three alternative front-end sources
 
 This is a **concern** source, and one of **three alternative front-end sources** a
